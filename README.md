@@ -51,4 +51,4 @@ reported run are in `requirements.txt`; seed 42. Retraining on other hardware ma
 
 Undergraduate research with Prof. Abdul Rasool, CSE (AI & ML), Lords Institute of Engineering and Technology.
 
-**Use of AI tools:** [fill in truthfully before publishing]
+**Use of AI tools:** AI tools helped with code and documentation. I reviewed the results."
